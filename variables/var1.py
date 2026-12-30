@@ -1,1 +1,1 @@
-python -c "print('Hello')"
+print('Hello')
