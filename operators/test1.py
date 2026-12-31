@@ -7,10 +7,10 @@ total = price + 20
 
 print("=" * 20)
 
-print(item1 + " " + item2)
+print("item:" + item1 + " " + item2)
 # print(Item)
-print(total)
-print(price)
-print(total / 2)
-print(price <= 300)
+print("total: " + str(total))
+print("price: " + str(price))
+print("average: " + str(total / 2))
+print("price <= 300: " + str(price <= 300))
 print("rice" in subject)
