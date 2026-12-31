@@ -1,5 +1,5 @@
-item1 = Rice
-item2 = bag
+item1 = "Rice"
+item2 = "bag"
 Item = ("item1", "item2")
 price = 50
 subject = "rice is in th`e bag"
