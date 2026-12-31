@@ -1,6 +1,6 @@
 item1 = "Rice"
 item2 = "bag"
-Item = ("item1", "item2")
+# Item = (item1  item2)
 price = 50
 subject = "rice is in th`e bag"
 total = price + 20
@@ -8,7 +8,7 @@ total = price + 20
 print("=" * 20)
 
 print(item1 + " " + item2)
-print(Item)
+# print(Item)
 print(total)
 print(price)
 print(total / 2)
