@@ -8,6 +8,7 @@ hotel_cost = 6000
 petrol_cost = 8000
 budget = 30000
 discount = 15
+leave_days = 6
 
 hours = travel_time // 60
 minutes = travel_time % 60
@@ -22,7 +23,6 @@ budget_left = budget - total_trip_cost
 cost_per_person = total_trip_cost / total_friends
 goa_trip = "Goa" in Trip_name
 
-
 print("trip_details: " + str(trip_details))
 print("travel_time: " + str(hours) + " hours " + str(minutes) + " minutes ")
 print("total_friends: " + str(total_friends))
@@ -32,3 +32,5 @@ print("budget_left: " + str(budget_left))
 print("cost_per_person: " + str(cost_per_person))
 print("discount_amount: " + str(discount_amount))
 print("goa_trip: " + str(goa_trip))
+print("money ok: " + str(total_trip_cost <= budget))
+print("leave ok: " + str(leave_days <= days))
